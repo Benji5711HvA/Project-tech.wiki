@@ -12,7 +12,7 @@ Gebruik const als standaard.
 Gebruik let alleen wanneer her-toewijzing nodig is.
 Geen var.
 
-## !!! Voorbeeld:
+## Voorbeeld:
 const gebruikersNaam = 'Benji'
 let aantalPogingen = 0
 const isIngelogd = false
@@ -26,12 +26,12 @@ Functies blijven zo klein mogelijk.
 
 
 
-## !!! Niet toegestaan:
+## Niet toegestaan:
 gebruikers.find(function(u) {
   return u.id === 1
 })
 
-## !!! Wel toegestaan:
+## Wel toegestaan:
 function vindGebruikerOpId(gebruiker) {
   return gebruiker.id === 1
 }
