@@ -6,9 +6,9 @@ Features
 
 
 
-1. Benjamin: Login/Registreren
-2. Mehmet: Berichten 
-3. Sanna: Match pagina (filteren)
-4. Salomé: Profiel Systeem
+ Benjamin: Login/Registreren
+ Mehmet: Berichten 
+ Sanna: Match pagina (filteren)
+ Salomé: Profiel Systeem
  
   
