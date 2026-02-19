@@ -1,8 +1,8 @@
 Features
 
-##  Benjamin: Login/Registreren
-## Mehmet: Berichten 
-## Sanna: Match pagina (filteren)
-## Salomé: Profiel Systeem
+  ### Benjamin: Login/Registreren
+###   Mehmet: Berichten 
+###   Sanna: Match pagina (filteren)
+###   Salomé: Profiel Systeem
  
   
