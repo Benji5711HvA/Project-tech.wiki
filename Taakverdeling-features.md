@@ -1,4 +1,4 @@
-# **Features **
+Features
 1. Login/Registreren
 2. Berichten
 3. Match Pagina (filteren)
