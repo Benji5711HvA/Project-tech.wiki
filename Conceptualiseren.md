@@ -14,3 +14,6 @@
 
 7. Recepten matchen
 
+Gekozen concept
+
+We willen een pagina maken waarin studenten/werkgevers met elkaar kunnen matchen waarin ze de zelfde brache zitten en hieruit met elkaar kunnen communiceren over hun vakgebied en connecten met elkaar.
