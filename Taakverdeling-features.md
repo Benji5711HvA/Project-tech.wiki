@@ -1,4 +1,4 @@
-Features
+## Features
 1. Login/Registreren
 2. Berichten
 3. Match Pagina (filteren)
@@ -6,9 +6,9 @@ Features
 
 
 
- Benjamin: Login/Registreren
- Mehmet: Berichten 
- Sanna: Match pagina (filteren)
- Salomé: Profiel Systeem
+##  Benjamin: Login/Registreren
+## Mehmet: Berichten 
+## Sanna: Match pagina (filteren)
+ ## Salomé: Profiel Systeem
  
   
