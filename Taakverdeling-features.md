@@ -1,4 +1,4 @@
-Features
+## Features
 
   ### Benjamin: Login/Registreren
 ###   Mehmet: Berichten 
