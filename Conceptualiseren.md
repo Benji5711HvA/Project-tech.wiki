@@ -1,6 +1,6 @@
 # Ideeën voor website:
 
-1. Matching website voor werknemers en werkgevers
+1. Matching website voor werknemers en vacatures.
 
 2. Platform voor muziekliefhebbers te matchen of basis van muziek voorkeuren
 
@@ -14,6 +14,17 @@
 
 7. Recepten matchen
 
-Gekozen concept
+8. pagina om mensen te matchen aan mensen die in dezelfde branche werken om ze te connecten
 
-We willen een pagina maken waarin studenten/werkgevers met elkaar kunnen matchen waarin ze de zelfde brache zitten en hieruit met elkaar kunnen communiceren over hun vakgebied en connecten met elkaar.
+Ons concept:
+
+We willen een website maken waar jongeren vacatures kunnen vinden aan de hand van hun voorkeuren. Ze kunnen zo hun filteren op basis van bijvoorbeeld salaris, aantal uren, locatie, dienstverbanden, vakgebied, opleidingsniveau of talen. Nadat ze een vacature geswiped hebben controleert de werkgever of hij/zij voldoet aan de eisen, als dit zo is worden ze uitgenodigd op een solicitatiegesprek.
+
+Stijl:
+
+Zwart en oranje 
+
+
+
+
+
