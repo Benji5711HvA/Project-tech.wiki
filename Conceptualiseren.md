@@ -22,12 +22,16 @@ We willen een website maken waar jongeren vacatures kunnen vinden aan de hand va
 
 ## Doelgroep:
 
-Jongeren die opzoek zijn naar een nieuw (bij)baan
-
+Scholieren (middelbare school) die op zoek zijn naar een bijbaan die ze naast school kunnen doen.
+Jongeren vinden vaak belangrijk:
+- Flexibele werktijden (goed te combineren met school of studie)
+- Leuke werksfeer met leeftijdsgenoten
+- Dicht bij huis werken
+- Snel geld verdienen
+- Werk dat niet te ingewikkeld is
 
 ## Look en feel:
 
-Zwart en oranje 
 
 ## Gebruikersbelangen:
 -   
