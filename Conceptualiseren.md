@@ -24,16 +24,13 @@ We willen een website maken waar jongeren vacatures kunnen vinden aan de hand va
 
 Jongeren die opzoek zijn naar een nieuw (bij)baan
 
-### Welke interacties zijn nodig?:
-
-
 
 ## Look en feel:
 
 Zwart en oranje 
 
-# Gebruikersbelangen:
-- 
+## Gebruikersbelangen:
+-  
 ## technische eisen
 
 
