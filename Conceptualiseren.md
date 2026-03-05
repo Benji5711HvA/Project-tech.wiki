@@ -42,13 +42,15 @@ Jongeren vinden vaak belangrijk:
 
 
 ## Gebruikersbelangen:
--   Gebruikers moeten eenvoudig vacatures kunnen vinden die aansluiten bij hun voorkeuren, zodat ze snel een passende baan kunnen vinden. 
+-   Gebruikers moeten vacatures kunnen vinden die aansluiten bij hun voorkeuren, zodat ze een passende baan kunnen vinden. 
 
 - Gebruikers moeten vacatures kunnen filteren op verschillende criteria zoals salaris, locatie, aantal uren, vakgebied en opleidingsniveau. Zodat ze alleen relevante vacatures te zien krijgen. 
 
-- Gebruikers moeten vacatures snel kunnen bekijken en beoordelen, zodat ze efficient kunnen bepalen of een vacature interessant is. 
+- Gebruikers moeten vacatures kunnen bekijken en beoordelen, zodat ze efficient kunnen bepalen of een vacature interessant is. 
 
 - Gebruikers moeten meer informatie over een vacature kunnen bekijken voordat ze een keuze maken. 
+
+- Gebruikers moeten vacatures kunnen opslaan.
 
 - Gebruikers moeten een profiel kunnen invullen met informatie zoals opleiding, vaardigheden en talen.
 
