@@ -33,7 +33,6 @@ Jongeren vinden vaak belangrijk:
 ## Look en feel:
 
 ![Frame 1](https://github.com/user-attachments/assets/46251a67-c1f8-4b70-917b-60ef54c249f0)
-![Frame 1](https://github.com/user-attachments/assets/46251a67-c1f8-4b70-917b-60ef54c249f0)
 
 
 
