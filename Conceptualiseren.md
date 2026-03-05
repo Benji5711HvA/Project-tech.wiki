@@ -16,26 +16,28 @@
 
 8. pagina om mensen te matchen aan mensen die in dezelfde branche werken om ze te connecten
 
-Ons concept:
+## Ons concept:
 
 We willen een website maken waar jongeren vacatures kunnen vinden aan de hand van hun voorkeuren. Ze kunnen zo hun filteren op basis van bijvoorbeeld salaris, aantal uren, locatie, dienstverbanden, vakgebied, opleidingsniveau of talen. Nadat ze een vacature geswiped hebben controleert de werkgever of hij/zij voldoet aan de eisen, als dit zo is worden ze uitgenodigd op een solicitatiegesprek.
 
-Doelgroep:
+## Doelgroep:
 
 Jongeren die opzoek zijn naar een nieuw (bij)baan
 
-Welke interacties zijn nodig?:
+### Welke interacties zijn nodig?:
 
 
 
-Look en feel:
+## Look en feel:
 
 Zwart en oranje 
 
-Gebruikersbelangen:
+# Gebruikersbelangen:
 - 
+## technische eisen
 
-Job stories:
+
+# Job stories:
 De wensen van de gebruiker vertalen naar wat er in de website moet.
 
 When.... I want to .... So i can.....
