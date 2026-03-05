@@ -20,7 +20,7 @@ Het idee van een vacatureplatform viel het meeste op,
 
 ## Gekozen concept:
 
-We willen een website maken waar middelbarescholieren vacatures kunnen vinden aan de hand van hun voorkeuren. Ze kunnen zo hun filteren op basis van bijvoorbeeld salaris, aantal uren, locatie, dienstverbanden, vakgebied, opleidingsniveau of talen. Nadat ze een vacature geswiped hebben controleert de werkgever of hij/zij voldoet aan de eisen, als dit zo is worden ze uitgenodigd op een solicitatiegesprek.
+We willen een website maken waar middelbare scholieren vacatures kunnen vinden aan de hand van hun voorkeuren. Ze kunnen zo hun filteren op basis van bijvoorbeeld salaris, aantal uren, locatie, dienstverbanden, vakgebied, opleidingsniveau of talen. Nadat ze een vacature geswiped hebben controleert de werkgever of hij/zij voldoet aan de eisen, als dit zo is worden ze uitgenodigd op een solicitatiegesprek.
 
 We hebben uiteindelijk voor dit concept gekozen omdat we graag een moderne en aantrekkelijke website willen maken voor onze doelgroep. Binnen ons team herkennen we dat het lastig is om aan een eerste baan te komen, omdat je het sollicitatieproces nog niet eerder hebt meegemaakt. Daarom willen we jongeren helpen om op een eenvoudige manier een passende baan te vinden. We vinden dat veel bestaande apps en websites hier nog niet goed op inspelen of het proces niet echt stimuleren voor scholieren. Daarom willen wij een platform maken dat speciaal op deze doelgroep is gericht. 
 
@@ -102,17 +102,46 @@ De wensen van de gebruiker vertalen naar wat er in de website moet.
 
 When.... I want to .... So i can.....
 
-- Als ik opzoek ben naar een nieuwe baan. Wil ik kunnen filteren op verschillende eigenschappen (zoals aantal uur) , zodat de baan bij mij en mijn agenda past.
+1. Wanneer ik opzoek ben naar een nieuwe baan, wil ik kunnen filteren op aantal werkuren , zodat de baan bij mij en mijn agenda past.
 
-- Wanneer ik een interessante vacature zie, wil ik meer informatie over de vacature kunnen bekijken zodat ik kan bepalen of de baan bij mij past.
+2. Wanneer ik een interessante vacature zie, wil ik meer informatie over de vacature kunnen bekijken zodat ik kan bepalen of de baan bij mij past.
 
-- Wanneer ik wil reageren op vacatures, wil ik een account kunnen aanmaken zodat mijn gegevens en voorkeuren opgeslagen kunnen worden. 
+3. Wanneer ik wil reageren op vacatures, wil ik een account kunnen aanmaken zodat mijn gegevens en voorkeuren opgeslagen kunnen worden. 
 
-- Wanneer ik een account heb aangemaakt, wil ik mijn profiel kunnen invullen met bijvoorbeeld opleiding, vaardigheden en talen zodat werkgevers kunnen zien of ik aan de eisen van de vacature voldoe.
+4. Wanneer ik een account heb aangemaakt, wil ik mijn profiel kunnen invullen met bijvoorbeeld opleiding, vaardigheden en talen zodat werkgevers kunnen zien of ik aan de eisen van de vacature voldoe.
 
-- Wanneer ik een interessante vacature tegenkom, wil ik deze kunnen opslaan zodat ik deze later opnieuw kan bekijken. 
+5. Wanneer ik een interessante vacature tegenkom, wil ik deze kunnen opslaan zodat ik deze later opnieuw kan bekijken. 
 
+6. Wanneer ik mijn wachtwoord vergeten ben vergeten wil ik deze opnieuw kunnen aanvragen, zodat ik mijn account kan blijven gebruiken.
 
+7. Wanneer ik gereageerd heb op een vacature wil een een bericht ontvangen dat het gelukt is, zodat ik weet dat het goed is gegaan.
 
+8. Wanneer ik vacatures bekijk, wil ik kunnen sorteren op datum of relevantie, zodat ik de meest recente of passende vacatures eerst zie.
+
+9. Wanneer ik een vacature open, wil ik kunnen zien welke vaardigheden of ervaring vereist zijn, zodat ik kan bepalen of ik geschikt ben voor de functie.
+
+10. Wanneer ik een vacature bekijk, wil ik informatie zien over het salaris, zodat ik kan beoordelen of het bij mijn verwachtingen past.
+
+11. Wanneer ik een profiel heb, wil ik mijn cv kunnen uploaden, zodat ik sneller kan solliciteren op vacatures.
+
+12. Wanneer ik een account heb, wil ik mijn voorkeuren voor type baan (fulltime, parttime, freelance) kunnen instellen, zodat vacatures beter bij mij passen.
+
+13. Wanneer ik een vacature niet meer interessant vind, wil ik deze uit mijn opgeslagen vacatures kunnen verwijderen, zodat mijn lijst overzichtelijk blijft.
+
+14. Wanneer ik klaar ben met zoeken naar een baan, wil ik mijn account kunnen verwijderen, zodat mijn gegevens niet langer bewaard blijven.
+
+15. Wanneer ik klaar ben met zoeken, wil ik uit kunnen loggen, zodat mijn account niet open blijft staan.
+
+16. Wanneer ik veel vacatures zie, wil ik kunnen filteren op opleidingsniveau, zodat ik alleen vacatures zie die bij mijn opleiding passen.
+
+17. Wanneer ik een baan zoek, wil ik kunnen filteren op branche of sector, zodat ik sneller vacatures in mijn interessegebied vind.
+
+18. Wanneer ik een specifieke baan of bedrijf zoek, wil ik deze kunnen opzoeken, zodat ik ze sneller kan vinden.
+
+19. Wanneer ik een vacature bekijk, wil ik kunnen zien welk bedrijf de vacature plaatst, zodat ik meer kan leren over de werkgever.
+
+20. Wanneer ik een vacature open, wil ik kunnen zien waar de werkplek is, zodat ik weet of de locatie voor mij haalbaar is.
+
+21. Wanneer ik solliciteer, wil ik mijn gegevens automatisch overgenomen worden vanuit mijn profiel, zodat ik sneller kan reageren op vacatures.
 
 
