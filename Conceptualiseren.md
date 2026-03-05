@@ -55,7 +55,26 @@ Jongeren vinden vaak belangrijk:
 
 Bijvoorbeeld vacature kaarten, een carrousel waarin vacatures worden weergegeven.
 
-2. Backend 
+2. Backend
+
+De website heeft ook een backend nodig die wordt gebouwd met
+
+* Node.js
+* Express
+
+De backend regelt bijvoorbeeld het aanmaken van accounts, het ophalen van vacature uit de database, het verwerken van gebruikersacties en de routes van de verschillende pagina's.
+
+3. Database
+
+* MongoDB
+In de database worden gebruikers, vacatures en matches tussen gebruikers en vacatures.
+
+4. Login systeem
+* Account kunnen maken
+* kunnen inloggen op hun account
+
+hierdoor kunnen hun gegevens en voorkeuren worden opgeslagen.
+
 
 
 ## Job stories:
