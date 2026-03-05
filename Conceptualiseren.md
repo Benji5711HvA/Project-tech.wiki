@@ -34,7 +34,7 @@ Jongeren vinden vaak belangrijk:
 
 
 ## Gebruikersbelangen:
--   
+-   Gebruikers moeten kunnen filteren
 
 ## Technische eisen
 
