@@ -1,5 +1,4 @@
 # 1. Algemene regels
-* We werken met Trello voor taakverdeling.
 * Code moet leesbaar en consistent zijn.
 * Geen directe push naar main.
 * Pull Requests zijn verplicht.
