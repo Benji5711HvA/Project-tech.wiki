@@ -18,7 +18,7 @@
 
 ## Ons concept:
 
-We willen een website maken waar jongeren vacatures kunnen vinden aan de hand van hun voorkeuren. Ze kunnen zo hun filteren op basis van bijvoorbeeld salaris, aantal uren, locatie, dienstverbanden, vakgebied, opleidingsniveau of talen. Nadat ze een vacature geswiped hebben controleert de werkgever of hij/zij voldoet aan de eisen, als dit zo is worden ze uitgenodigd op een solicitatiegesprek.
+We willen een website maken waar middelbarescholieren vacatures kunnen vinden aan de hand van hun voorkeuren. Ze kunnen zo hun filteren op basis van bijvoorbeeld salaris, aantal uren, locatie, dienstverbanden, vakgebied, opleidingsniveau of talen. Nadat ze een vacature geswiped hebben controleert de werkgever of hij/zij voldoet aan de eisen, als dit zo is worden ze uitgenodigd op een solicitatiegesprek.
 
 ## Doelgroep:
 
