@@ -12,7 +12,7 @@
 
 6. Een platform waarbij gebruikers recepten kunnen vinden die passen bij hun voorkeuren zoals dieet of ingrediënten. 
 
-7.Een website waarbij mensen met elkaar gematcht worden die in dezelfde branche werken zodat zij kunnen netwerken, samen werken of kennis kunnen delen. 
+7. Een website waarbij mensen met elkaar gematcht worden die in dezelfde branche werken zodat zij kunnen netwerken, samen werken of kennis kunnen delen. 
 
 
 
