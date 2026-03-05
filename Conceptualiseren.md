@@ -27,14 +27,9 @@ We hebben uiteindelijk voor dit concept gekozen omdat we graag een moderne en aa
 ## Doelgroep:
 
 Scholieren (middelbare school) die op zoek zijn naar een bijbaan die ze naast school kunnen doen.
-Jongeren vinden vaak belangrijk:
-- Flexibele werktijden (goed te combineren met school of studie)
-- Leuke werksfeer met leeftijdsgenoten
-- Dicht bij huis werken
-- Snel geld verdienen
-- Werk dat niet te ingewikkeld is
 
 ## Look en feel:
+
 
 ![Frame 1](https://github.com/user-attachments/assets/46251a67-c1f8-4b70-917b-60ef54c249f0)
 
@@ -81,7 +76,8 @@ In de database worden gebruikers, vacatures en matches tussen gebruikers en vaca
 
 4. Login systeem
 * Account kunnen maken
-* kunnen inloggen op hun account
+* kunnen in- en uitloggen op hun account
+* Account kunnen verwijderen
 
 Hierdoor kunnen hun gegevens en voorkeuren worden opgeslagen.
 
@@ -93,6 +89,7 @@ De website moeten vacatures kunnen
 * Zoeken
 * Filteren
 * Sorteren
+* Opslaan
 
 6. GitHub gebruiken
 * Het opslaan van onze code in een repository
