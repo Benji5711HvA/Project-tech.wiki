@@ -40,7 +40,7 @@ De wensen van de gebruiker vertalen naar wat er in de website moet.
 
 When.... I want to .... So i can.....
 
-- Als ik opzoek ben naar een nieuwe baan. Wil ik kunnen kiezen hoeveel uur ik kan werken, zodat de baan in mijn agenda past.
+- Als ik opzoek ben naar een nieuwe baan. Wil ik kunnen filteren op verschillende eigenschappen (zoals aantal uur) , zodat de baan bij mij en mijn agenda past.
 - 
 
 
