@@ -1,22 +1,22 @@
 # Concepten
 
-1. Matching website voor werknemers en vacatures.
+1. Een matching website voor werknemers en vacatures, waarbij gebruikers vacatures kunnen vinden op basis van hun voorkeuren zoals salaris, locatie, aantal uren en vakgebied. 
 
-2. Platform voor muziekliefhebbers te matchen of basis van muziek voorkeuren
+2. Een platform voor muziekliefhebbers waarbij gebruikers nieuwe muziek kunnen ontdekken en gemtacht worden met artiesten of playlists op basis van hun muziekvoorkeuren.
 
-3. Website waarbij mensen 
+3. Een website waarbij mensen met dezelfde hobby's met elkaar gematcht worden, zodat zij samen activiteiten kunnen ondernemen of nieuwe mensen met dezelfde interesses kunnen ontmoeten. 
 
-4. Matching platform waarbij mensen met dezelfde hobbies met elkaar kunnen matchen.
+4. Een platform waarbij muzikanten met elkaar gematcht worden om bands te vormen op basis van hun instrument, muziekstijl en ervaringsniveau. 
 
-5. Platform om muziekanten aan elkaar te matchen om bands te vormen.
+5. Een Matching website waarbij woningen worden gematcht met woningzoekende op basis van voorkeuren zoals locatie, prijs en type woning. 
 
-6. Woningen matchen aan woningzoekende
+6. Een platform waarbij gebruikers recepten kunnen vinden die passen bij hun voorkeuren zoals dieet of ingrediënten. 
 
-7. Recepten matchen 
+7.Een website waarbij mensen met elkaar gematcht worden die in dezelfde branche werken zodat zij kunnen netwerken, samen werken of kennis kunnen delen. 
 
-8. pagina om mensen te matchen aan mensen die in dezelfde branche werken om ze te connecten
 
-## Ons concept:
+
+## Gekozen concept:
 
 We willen een website maken waar middelbarescholieren vacatures kunnen vinden aan de hand van hun voorkeuren. Ze kunnen zo hun filteren op basis van bijvoorbeeld salaris, aantal uren, locatie, dienstverbanden, vakgebied, opleidingsniveau of talen. Nadat ze een vacature geswiped hebben controleert de werkgever of hij/zij voldoet aan de eisen, als dit zo is worden ze uitgenodigd op een solicitatiegesprek.
 
