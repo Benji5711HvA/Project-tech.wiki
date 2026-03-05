@@ -47,6 +47,15 @@ Jongeren vinden vaak belangrijk:
 - De website moet overzichtelijk en gebruiksvriendelijk zijn zodat jongeren gemakkelijk door vacatures kunnen navigeren. 
 
 ## Technische eisen
+ 
+1. Frontend
+* HTML
+* CSS
+* Javascript
+
+Bijvoorbeeld vacature kaarten, een carrousel waarin vacatures worden weergegeven.
+
+2. Backend 
 
 
 ## Job stories:
