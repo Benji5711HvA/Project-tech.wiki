@@ -73,9 +73,21 @@ In de database worden gebruikers, vacatures en matches tussen gebruikers en vaca
 * Account kunnen maken
 * kunnen inloggen op hun account
 
-hierdoor kunnen hun gegevens en voorkeuren worden opgeslagen.
+Hierdoor kunnen hun gegevens en voorkeuren worden opgeslagen.
 
+5. Data tonen en filteren
 
+De website moeten vacatures kunnen
+
+* Tonen in een overzicht
+* Zoeken
+* Filteren
+* Sorteren
+
+6. GitHub gebruiken
+* Het opslaan van onze code in een repository
+* Het uploaden van nieuwe code
+* Samenwerken met branches
 
 ## Job stories:
 De wensen van de gebruiker vertalen naar wat er in de website moet.
