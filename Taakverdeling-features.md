@@ -6,7 +6,7 @@ Account
 Favorieten
 Matching
 
-###Pagina's:
+### Pagina's:
 
 Inloggen/ account pagina, features:
 - Favorieten, account, inloggen
