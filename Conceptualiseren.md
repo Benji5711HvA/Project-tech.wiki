@@ -31,10 +31,10 @@ Zwart en oranje
 
 ## Gebruikersbelangen:
 -  
-## technische eisen
+## Technische eisen
 
 
-# Job stories:
+## Job stories:
 De wensen van de gebruiker vertalen naar wat er in de website moet.
 
 When.... I want to .... So i can.....
