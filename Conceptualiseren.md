@@ -30,8 +30,7 @@ Scholieren (middelbare school) die op zoek zijn naar een bijbaan die ze naast sc
 
 ## Look en feel:
 
-<img width="1101" height="820" alt="Frame 1" src="https://github.com/user-attachments/assets/981b4a58-e3b4-4136-bdef-94267858db74" />
-
+<img width="1101" height="820" alt="stijlblad" src="https://github.com/user-attachments/assets/02cacded-200a-4cfd-b302-126d15a741d2" />
 
 ## Gebruikersbelangen:
 -   Gebruikers moeten vacatures kunnen vinden die aansluiten bij hun voorkeuren, zodat ze een passende baan kunnen vinden. 
