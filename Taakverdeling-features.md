@@ -18,5 +18,5 @@ Sanna
 * Favorieten pagina & Matching
 
 Salomé
-* Zoekpagina & Profiel
+* Zoekpagina & Profiel aanpassen
 
