@@ -30,6 +30,7 @@ Scholieren (middelbare school) die op zoek zijn naar een bijbaan die ze naast sc
 
 ## Look en feel:
 
+<img width="1101" height="820" alt="Frame 1" src="https://github.com/user-attachments/assets/981b4a58-e3b4-4136-bdef-94267858db74" />
 
 
 ## Gebruikersbelangen:
