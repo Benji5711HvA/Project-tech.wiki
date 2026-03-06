@@ -6,13 +6,18 @@ Account
 Favorieten
 Matching
 
-### Pagina's:
+### Taak verdeling Pagina's:
 
-Inloggen/ account pagina, features:
-- Favorieten, account, inloggen
+Mehmet
+* * Favorieten pagina & Zoek Pagina
 
-Zoekpagina, features:
-- Filteren, zoeken, sorteren
+Benjamin
+* * Account pagina & Matching
 
-Matching:
-- Filteren 
+Sanna
+* * Matching pagina & Zoek Pagina
+
+Salomé
+* * Profiel Pagina
+
+
