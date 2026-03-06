@@ -20,9 +20,9 @@ Het idee van een vacatureplatform viel het meeste op,
 
 ## Gekozen concept:
 
-We willen een website maken waar middelbare scholieren vacatures kunnen vinden aan de hand van hun voorkeuren. Ze kunnen zo hun filteren op basis van bijvoorbeeld salaris, aantal uren, locatie, dienstverbanden, vakgebied, opleidingsniveau of talen. Nadat ze een vacature geswiped hebben controleert de werkgever of hij/zij voldoet aan de eisen, als dit zo is worden ze uitgenodigd op een solicitatiegesprek.
+Wij willen een website maken waarop middelbare scholieren vacatures kunnen vinden op basis van hun voorkeuren. Gebruikers kunnen vacatures filteren op bijvoorbeeld salaris, aantal uren, locatie, dienstverband, vakgebied, opleidingsniveau en talen. Onmdat de website vooral voor laptop schermen wordt ontworpen, maken we geen gebruik van een swipe fucntie, in plaats daarvan tonen we vacatures in overzichtelijke carrousel. Daar kan de gebruiker via buttons aangeven of ze interesse hebben. 
 
-We hebben uiteindelijk voor dit concept gekozen omdat we graag een moderne en aantrekkelijke website willen maken voor onze doelgroep. Binnen ons team herkennen we dat het lastig is om aan een eerste baan te komen, omdat je het sollicitatieproces nog niet eerder hebt meegemaakt. Daarom willen we jongeren helpen om op een eenvoudige manier een passende baan te vinden. We vinden dat veel bestaande apps en websites hier nog niet goed op inspelen of het proces niet echt stimuleren voor scholieren. Daarom willen wij een platform maken dat speciaal op deze doelgroep is gericht. 
+We hebben voor dit concept gekozen omdat we een moderne en aantrekkelijke website willen maken voor scholieren. Veel jongere vinden het lastig om een eerste baan te vinden en hebben nog weinig ervaring met solliciteren. Met dit platform willen we het proces eenvoudiger maken.
 
 ## Doelgroep:
 
