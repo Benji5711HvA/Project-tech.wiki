@@ -14,10 +14,6 @@
 
 7. Een website waarbij mensen met elkaar gematcht worden die in dezelfde branche werken zodat zij kunnen netwerken, samen werken of kennis kunnen delen. 
 
-
-
-Het idee van een vacatureplatform viel het meeste op, 
-
 ## Gekozen concept:
 
 Wij willen een website maken waarop middelbare scholieren vacatures kunnen vinden op basis van hun voorkeuren. Gebruikers kunnen vacatures filteren op bijvoorbeeld salaris, aantal uren, locatie, dienstverband, vakgebied, opleidingsniveau en talen. Omdat de website vooral voor laptop schermen wordt ontworpen, maken we geen gebruik van een swipe fucntie, in plaats daarvan tonen we vacatures in overzichtelijke carrousel. Daar kan de gebruiker via buttons aangeven of ze interesse hebben. 
