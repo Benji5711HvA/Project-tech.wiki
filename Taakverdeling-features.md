@@ -12,7 +12,7 @@ Mehmet
 * Favorieten pagina & Matching
 
 Benjamin
-* Account pagina & Profiel
+* Account pagina & Profiel aanmaken
 
 Sanna
 * Favorieten pagina & Matching
