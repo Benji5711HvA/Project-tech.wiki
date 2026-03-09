@@ -5,7 +5,7 @@
 * Houd code simpel en duidelijk.
 
 # 2. Variabelen
-* Variabelen zijn in het Nederlands.
+* Variabelen zijn in het engels.
 * Gebruik camelCase.
 * Gebruik const als standaard.
 * Gebruik let alleen wanneer her-toewijzing nodig is.
@@ -45,7 +45,7 @@ gebruikers.find(vindGebruikerOpId)
 * Constants: UPPER_SNAKE_CASE
 
 # 5. Comments
-* Comments altijd in het Nederlands.
+* Comments altijd in het Engels.
 * Gebruik alleen //
 * Leg uit waarom, niet wat de code letterlijk doet.
 
@@ -64,7 +64,7 @@ gebruikers.find(vindGebruikerOpId)
 * Een feature is klaar wanneer:
 * De code werkt.
 * Geen anonieme functies aanwezig zijn.
-* Naamgeving correct is (Nederlands + camelCase).
+* Naamgeving correct is (Engels + camelCase).
 * Formatting klopt.
 * Pull Request is gereviewd.
 
