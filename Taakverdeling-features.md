@@ -9,14 +9,14 @@ Matching
 ### Taak verdeling Pagina's:
 
 Mehmet
-* Favorieten pagina & Matching
+* Favorieten pagina 
 
 Benjamin
-* Account pagina & Profiel aanmaken
+* Account pagina 
 
 Sanna
-* Favorieten pagina & Matching
+* Matching
 
 Salomé
-* Zoekpagina & Profiel aanpassen
+* Zoekpagina 
 
