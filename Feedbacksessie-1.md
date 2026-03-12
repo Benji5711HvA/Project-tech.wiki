@@ -47,8 +47,11 @@ Wat kan beter
 
 ### Ontwerpproces
 Deze week heb ik vooral gewerkt aan de accountpagina's, dus registreren, inloggen en profiel aanmaken. Ik ben begonnen met de HTML en ben daarna overgegaan naar EJS. Daarbij liep ik tegen een fout aan waarbij de URL in de form action niet klopte met de route in de backend. Na wat debuggen had ik dat opgelost.
+
 Daarnaast hebben we als team nagedacht over welke API we gaan gebruiken. We hadden drie opties bekeken: JSearch via RapidAPI, Adzuna en de ESCO API. JSearch gaf niet echt relevante resultaten voor ons concept. De ESCO API is een Europese API met beroepen en vaardigheden, maar die levert geen echte vacatures. Adzuna bleek uiteindelijk de beste optie omdat die meer parttime vacatures heeft en goed te filteren is. We hebben ook besloten de doelgroep aan te passen van middelbare scholieren naar volwassenen, omdat er voor die groep gewoon veel meer bruikbare API's beschikbaar zijn.
+
 Ook hebben we wat tijd gestoken in het fixen van GitHub, want we hadden problemen met branches waarbij pushen en pullen niet goed ging.
+
 Qua backend heb ik al een werkende basis staan. Registreren en inloggen werken, wachtwoorden worden gehashed met bcrypt en sessies worden bijgehouden met express-session. Stap 1 van het profiel aanmaken werkt ook, de ingevulde gegevens worden opgeslagen in MongoDB.
 
 ### Reflectie op mijn rol in het team
