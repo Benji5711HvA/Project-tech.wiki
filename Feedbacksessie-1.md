@@ -7,12 +7,12 @@ Daarnaast hebben we verschillende onderzoek gedaan naar API's die we kunnen gebr
 
 **Reflectie op mijn rol in het team**
 
-**Wat ging goed**
+Wat ging goed
 * Ik hielp actief met het oplossen van GitHub problemen
 * Ik dacht mee over het concept en de doelgroep
 * Ik werkte aan een goede basis voor het project
 
-**Wat kan beter**
+Wat kan beter
 * Soms loop ik te lang vast zonder hulp te vragen
 * Ik wil volgende week meer focus op mijn eigen component
 
