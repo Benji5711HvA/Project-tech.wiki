@@ -16,13 +16,15 @@
 
 ## Gekozen concept:
 
-Wij willen een website maken waarop middelbare scholieren vacatures kunnen vinden op basis van hun voorkeuren. Gebruikers kunnen vacatures filteren op bijvoorbeeld salaris, aantal uren, locatie, dienstverband, vakgebied, opleidingsniveau en talen. Omdat de website vooral voor laptop schermen wordt ontworpen, maken we geen gebruik van een swipe fucntie, in plaats daarvan tonen we vacatures in overzichtelijke carrousel. Daar kan de gebruiker via buttons aangeven of ze interesse hebben. 
+Wij willen een website ontwikkelen waarop volwassenen vacatures kunnen vinden op basis van hun persoonlijk voorkeuren. Gebruikers kunnen vacatures filteren op bijvoorbeeld salaris, aantal werkuren, locatie, dienstverband, vakgebied, opleidingsniveau en talen.
 
-We hebben voor dit concept gekozen omdat we een moderne en aantrekkelijke website willen maken voor scholieren. Veel jongere vinden het lastig om een eerste baan te vinden en hebben nog weinig ervaring met solliciteren. Met dit platform willen we het proces eenvoudiger maken.
+Omdat de website wordt ontworpen voor laptop en desktopschermen, maken wij geen gebruik van een swipe functie. In plaats daarvan worden vacatures weergegeven in een overzichtelijke carrousel, waarbij gebruikers met behulp van knoppen kunnen aangeven of zij interesse hebben in een vacature. 
+
+Wij hebben voor dit concept gekozen omdat we gebruiksvriendelijke en toegankelijke website willen maken die volwassen helpt bij het vinden van passend werk. Veel werkzoekende ervaren dat het zoeken naar een baan onoverzichtelijk en tijdrovend kan zijn. Met dit platform willen wij het sollicitatie proces eenvoudiger, sneller en overzichtelijker maken. 
 
 ## Doelgroep:
 
-Scholieren (middelbare school) die op zoek zijn naar een bijbaan die ze naast school kunnen doen.
+Ons doelgroep zijn volwassene die op zoek zijn naar een baan
 
 ## Look en feel:
 
