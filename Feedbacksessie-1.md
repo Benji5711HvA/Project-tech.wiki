@@ -23,14 +23,25 @@ Daarnaast hebben we verschillende onderzoek gedaan naar API's die we kunnen gebr
 # Sanna
 
 Ontwerpproces
+Naar aanleiding van de vorige feedbacksessie met de docenten hebben we als team besloten ons concept aan te passen. Ons oorspronkelijke idee was een matchingwebsite voor middelbare scholieren die een bijbaan zoeken, maar we konden geen geschikte API vinden voor deze doelgroep. Daarom hebben we de doelgroep veranderd naar volwassenen die een baan zoeken, omdat daar meer bruikbare vacature-API’s voor bestaan.
+Daarnaast heb ik mij verdiept in linters en deze geïnstalleerd in ons project. Linters controleren code op fouten en zorgen ervoor dat iedereen volgens dezelfde code-regels werkt. Ook heb ik samen met mijn team ons GitHub-project gefixt, omdat we eerst veel errors kregen door problemen met branches. In het volgende proces wil ik verder werken aan de code van de matchingpagina.
 
 **Reflectie op mijn rol in het team**
 
 **Wat ging goed**
+* Ik heb onderzocht of de API’s die we wilden gebruiken geschikt zijn voor onze filter- en sorteerfunctie.
+* Ik heb linters geïnstalleerd en toegepast in het project.
+* Ik heb meegeholpen om problemen in ons GitHub-project op te lossen.
 
 **Wat kan beter**
+* Ik wil meer tijd vrijmaken om aan het eindproduct te werken.
+* Als ik iets uit de lesstof niet begrijp, moet ik sneller vragen stellen.
+
 
 **Feedback vragen**
+* Is het een logische ontwerpkeuze om de doelgroep te veranderen naar volwassenen?
+* Zijn onze ontwerpkeuzes voor de filter- en sorteermogelijkheden duidelijk en bruikbaar voor de gebruiker?
+* Missen er nog belangrijke functies in ons ontwerp?
 
 # Benjamin
 
