@@ -22,9 +22,9 @@ Reflectie op mijn rol in het team
 
 # Sanna
 
-## Ontwerpproces
+Ontwerpproces
 
-## Reflectie op mijn rol in het team
+Reflectie op mijn rol in het team
 
 **Wat ging goed**
 
@@ -34,9 +34,9 @@ Reflectie op mijn rol in het team
 
 # Benjamin
 
-## Ontwerpproces
+Ontwerpproces
 
-## Reflectie op mijn rol in het team
+Reflectie op mijn rol in het team
 
 **Wat ging goed**
 
