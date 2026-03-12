@@ -70,6 +70,7 @@ Qua backend heb ik al een werkende basis staan. Registreren en inloggen werken, 
 * Ik wil validatie toevoegen aan stap 1 zodat velden niet leeg opgeslagen kunnen worden
 * De foutmeldingen in de views kunnen duidelijker zodat gebruikers beter zien wat er misgaat
 * De dashboardpagina moet nog worden uitgebouwd zodat gebruikers hun profielgegevens kunnen zien
+* Ik check al of een e-mailadres al bestaat bij registreren, maar er is nog geen goede melding als iemand probeert in te loggen met een account dat niet bestaat versus een verkeerd wachtwoord, dit wil ik duidelijker maken
 
 **Feedback vragen**
 
