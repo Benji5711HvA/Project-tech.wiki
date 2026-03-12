@@ -1,11 +1,11 @@
 # Mehmet
 
-## Ontwerpproces
+Ontwerpproces
 Deze week heb ik mijn vooral gericht op het opzetten van een goede basis voor ons project. Samen met mijn team heb ik gewerkt aan het oplossen van problemen met GitHub, zodat iedereen weer goed kon samen werken en code kon pushen en pullen.
 
 Daarnaast hebben we verschillende onderzoek gedaan naar API's die we kunnen gebruiken voor ons concept. Hierdoor hebben we ook de definitieve doelgroep bepaald. Verder ik gewerkt aan het opzetten van de basisstructuur van de website. Wat ik wil meenemen naar volgende week is graag goed beginnen aan mijn code en hier stappen in maken.
 
-## Reflectie op mijn rol in het team
+Reflectie op mijn rol in het team
 
 **Wat ging goed**
 * Ik hielp actief met het oplossen van GitHub problemen
