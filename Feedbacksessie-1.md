@@ -68,7 +68,7 @@ Qua backend heb ik al een werkende basis staan. Registreren en inloggen werken, 
 * De foutmeldingen in de views kunnen duidelijker zodat gebruikers beter zien wat er misgaat
 * De dashboardpagina moet nog worden uitgebouwd zodat gebruikers hun profielgegevens kunnen zien
 
-### Feedback vragen
+## Feedback vragen
 * Is de keuze om de doelgroep te veranderen naar volwassenen een logische ontwerpkeuze?
 * Zijn mijn accountpagina's qua opbouw al goed genoeg om straks de rest aan te koppelen?
 * Klopt de volgorde van de profielstappen vanuit gebruikersperspectief, of zou je iets anders indelen?
