@@ -24,7 +24,7 @@ Wij hebben voor dit concept gekozen omdat we gebruiksvriendelijke en toegankelij
 
 ## Doelgroep:
 
-Ons doelgroep zijn volwassene die op zoek zijn naar een baan
+Onze doelgroep bestaat uit werkzoekende volwassenen die actief op zoek zijn naar werk of zich willen orienteren op een nieuwe baan. Zij vinden het belangrijk om vacatures snel te kunnen. Filteren en overzichtelijk te bekijken op een latopt of desktop.
 
 ## Look en feel:
 
