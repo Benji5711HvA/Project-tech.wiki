@@ -5,7 +5,7 @@ Deze week heb ik mijn vooral gericht op het opzetten van een goede basis voor on
 
 Daarnaast hebben we verschillende onderzoek gedaan naar API's die we kunnen gebruiken voor ons concept. Hierdoor hebben we ook de definitieve doelgroep bepaald. Verder ik gewerkt aan het opzetten van de basisstructuur van de website. Wat ik wil meenemen naar volgende week is graag goed beginnen aan mijn code en hier stappen in maken.
 
-Reflectie op mijn rol in het team
+**Reflectie op mijn rol in het team**
 
 **Wat ging goed**
 * Ik hielp actief met het oplossen van GitHub problemen
@@ -24,7 +24,7 @@ Reflectie op mijn rol in het team
 
 Ontwerpproces
 
-Reflectie op mijn rol in het team
+**Reflectie op mijn rol in het team**
 
 **Wat ging goed**
 
@@ -36,7 +36,7 @@ Reflectie op mijn rol in het team
 
 Ontwerpproces
 
-Reflectie op mijn rol in het team
+**Reflectie op mijn rol in het team**
 
 **Wat ging goed**
 
