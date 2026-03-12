@@ -28,12 +28,12 @@ Daarnaast heb ik mij verdiept in linters en deze geïnstalleerd in ons project. 
 
 **Reflectie op mijn rol in het team**
 
-**Wat ging goed**
+Wat ging goed
 * Ik heb onderzocht of de API’s die we wilden gebruiken geschikt zijn voor onze filter- en sorteerfunctie.
 * Ik heb linters geïnstalleerd en toegepast in het project.
 * Ik heb meegeholpen om problemen in ons GitHub-project op te lossen.
 
-**Wat kan beter**
+Wat kan beter
 * Ik wil meer tijd vrijmaken om aan het eindproduct te werken.
 * Als ik iets uit de lesstof niet begrijp, moet ik sneller vragen stellen.
 
@@ -49,9 +49,9 @@ Ontwerpproces
 
 **Reflectie op mijn rol in het team**
 
-**Wat ging goed**
+Wat ging goed
 
-**Wat kan beter**
+Wat kan beter
 
 **Feedback vragen**
 
