@@ -1,6 +1,4 @@
-## Features
-
-Zoekpagina
+# Features
 Filteren
 Account
 Favorieten
