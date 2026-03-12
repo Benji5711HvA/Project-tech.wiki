@@ -17,6 +17,5 @@ Benjamin
 Sanna
 * Matching
 
-Salomé
-* Zoekpagina 
+
 
