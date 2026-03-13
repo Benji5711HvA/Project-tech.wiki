@@ -80,3 +80,8 @@ Qua backend heb ik al een werkende basis staan. Registreren en inloggen werken, 
 
 ### Na de feedbacksessie
 
+Tijdens de feedbacksessie hebben wij algemene feedback gekregen op het concept en de werking van onze website. Zo werd aangegeven dat Zo werd aangegeven dat het niet nodig is om binnen de applicatie zelf een gesprek in te plannen met een bedrijf. In plaats daarvan kunnen wij bij een vacature eenvoudig het telefoonnummer of e-mailadres van het bedrijf tonen, zodat de gebruiker buiten de website om verder contact kan opnemen.
+
+Er werd ook geadviseerd om op de vacaturepagina een automatische melding te tonen wanneer een gebruiker reageert op een vacature. Op deze manier krijgt de gebruiker direct feedback dat de sollicitatie succesvol is verstuurd en dat het bedrijf later contact zal opnemen.
+
+
