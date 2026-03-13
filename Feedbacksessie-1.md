@@ -18,7 +18,10 @@ Wat kan beter
 
 **Feedback vragen**
 * Past onze gekozen doelgroep bij ons concept?
+Antwoord: Ja, jullie nieuwe doelgroep sluit mooi aan bij jullie wireframes en concept. Het is goed dat jullie de doelgroep hebben aangepast omdat jullie anders geen goede API konden gebruiken voor jullie matchende website.
+
 * Is het slim dat we eerst veel tijd hebben gestoken in GitHub?
+Antwoord: Nee, ik zou voortaan niet zoveel tijd besteden aan jullie GitHub maar meer oefenen met de lesstof en aan jullie eindopdracht werken want jullie hebben nu niet zo veel code voor jullie eindproduct waardoor jullie vanaf volgende week veel code gaan moeten schrijven.
 
 # Sanna
 
@@ -40,8 +43,13 @@ Wat kan beter
 
 **Feedback vragen**
 * Is het een logische ontwerpkeuze om de doelgroep te veranderen naar volwassenen?
+Antwoord: Van verschillende groepjes heb ik als antwoord ontvangen dat het juist heel goed is dat we op tijd erachter zijn gekomen dat ons huidige doelgroep niet goed genoeg is om mee verder te gaan aangezien we geen passende API konden vinden.
+
 * Zijn onze ontwerpkeuzes voor de filter- en sorteermogelijkheden duidelijk en bruikbaar voor de gebruiker?
+Antwoord: Als antwoord hebben wij ontvangen dat wij voor ons zelf moeten nadenken welke filter- en sorteermogelijkheden passen bij onze nieuwe gekozen doelgroep. Dit puntje moeten we als team concreet verduidelijken voor ons zelf.
+
 * Missen er nog belangrijke functies in ons ontwerp?
+Antwoord: Van verschillende groepjes heb ik als antwoord gekregen dat onze functies tot nu toe goed zijn en dat er niet bepaalde functies zijn die missen binnen ons concept
 
 # Benjamin
 
@@ -75,13 +83,17 @@ Qua backend heb ik al een werkende basis staan. Registreren en inloggen werken, 
 **Feedback vragen**
 
 * Is de keuze om de doelgroep te veranderen naar volwassenen een logische ontwerpkeuze?
-* Zijn mijn accountpagina's qua opbouw al goed genoeg om straks de rest aan te koppelen?
-* Klopt de volgorde van de profielstappen vanuit gebruikersperspectief, of zou je iets anders indelen?
+Antwoord: Ja, want jullie doelgroep was te specifiek en te gericht naar een klein groepje namelijk middelbare scholieren die willen beginnen met werken. Het is de juiste keuze dat jullie de doelgroep hebben verbreed. Ook is het goed dat jullie meer API's kunnen vinden en daardoor meer opties hebben voor jullie website.
 
+* Zijn mijn accountpagina's qua opbouw al goed genoeg om straks de rest aan te koppelen?
+Antwoord: 
+* Klopt de volgorde van de profielstappen vanuit gebruikersperspectief, of zou je iets anders indelen?
+Antwoord: Ja de volgorde klopt, ik zou alleen kijken of de flow lekker loopt. 
 ### Na de feedbacksessie
 
 Tijdens de feedbacksessie hebben wij algemene feedback gekregen op het concept en de werking van onze website. Zo werd aangegeven dat Zo werd aangegeven dat het niet nodig is om binnen de applicatie zelf een gesprek in te plannen met een bedrijf. In plaats daarvan kunnen wij bij een vacature eenvoudig het telefoonnummer of e-mailadres van het bedrijf tonen, zodat de gebruiker buiten de website om verder contact kan opnemen.
 
 Er werd ook geadviseerd om op de vacaturepagina een automatische melding te tonen wanneer een gebruiker reageert op een vacature. Op deze manier krijgt de gebruiker direct feedback dat de sollicitatie succesvol is verstuurd en dat het bedrijf later contact zal opnemen.
+
 
 
