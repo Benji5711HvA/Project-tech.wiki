@@ -78,5 +78,5 @@ Qua backend heb ik al een werkende basis staan. Registreren en inloggen werken, 
 * Zijn mijn accountpagina's qua opbouw al goed genoeg om straks de rest aan te koppelen?
 * Klopt de volgorde van de profielstappen vanuit gebruikersperspectief, of zou je iets anders indelen?
 
-## ## Na de feedbacksessie
+##Na de feedbacksessie
 
