@@ -2,7 +2,7 @@
 
 1. Een matching website voor werknemers en vacatures, waarbij gebruikers vacatures kunnen vinden op basis van hun voorkeuren zoals salaris, locatie, aantal uren en vakgebied. 
 
-2. Een platform voor muziekliefhebbers waarbij gebruikers nieuwe muziek kunnen ontdekken en gemtacht worden met artiesten of playlists op basis van hun muziekvoorkeuren.
+2. Een platform voor muziekliefhebbers waarbij gebruikers nieuwe muziek kunnen ontdekken en gematcht worden met artiesten of playlists op basis van hun muziekvoorkeuren.
 
 3. Een website waarbij mensen met dezelfde hobby's met elkaar gematcht worden, zodat zij samen activiteiten kunnen ondernemen of nieuwe mensen met dezelfde interesses kunnen ontmoeten. 
 
