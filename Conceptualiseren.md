@@ -43,7 +43,7 @@ Onze doelgroep bestaat uit werkzoekende volwassenen die actief op zoek zijn naar
 
 - Gebruikers moeten een profiel kunnen invullen met informatie zoals opleiding, vaardigheden en talen.
 
-- De website moet overzichtelijk en gebruiksvriendelijk zijn zodat jongeren gemakkelijk door vacatures kunnen navigeren. 
+- De website moet overzichtelijk en gebruiksvriendelijk zijn zodat de gebruikers gemakkelijk door vacatures kunnen navigeren. 
 
 ## Technische eisen
  
