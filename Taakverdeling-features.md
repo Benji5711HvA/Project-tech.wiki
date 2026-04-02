@@ -13,7 +13,7 @@ Benjamin
 * Account pagina 
 
 Sanna
-* Matching
+* Matching & filteren
 
 
 
