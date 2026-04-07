@@ -12,7 +12,7 @@ Ook de API zelf vond ik soms lastig om te begrijpen. De documentatie was niet al
 
 Daarnaast heb ik meegedacht over de keuze voor de API. We hebben verschillende opties bekeken, zoals JSearch, de ESCO API en Adzuna. Uiteindelijk hebben we gekozen voor Adzuna, omdat die het beste aansloot op ons project, vooral door het aanbod aan parttime vacatures en de filtermogelijkheden.
 
-Inmiddels hebben we als team besloten om vacatures niet meer via een API op te halen, maar vanuit onze eigen database. De API gebruiken we nu alleen nog voor de filters, zoals skills, locatie en vakgebied. Dat past uiteindelijk beter bij wat we willen bouwen.![alt](url)
+Inmiddels hebben we als team besloten om vacatures niet meer via een API op te halen, maar vanuit onze eigen database. De API gebruiken we nu alleen nog voor de filters, zoals skills, locatie en vakgebied. Dat past uiteindelijk beter bij wat we willen bouwen.
 
 ## Feedback en leerpunten
 
