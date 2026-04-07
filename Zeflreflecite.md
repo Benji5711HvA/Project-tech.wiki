@@ -40,6 +40,31 @@ Daarnaast wil ik mezelf verder ontwikkelen in het werken met API’s. Vooral in 
 
 # Sanna
 
+## Mijn rol binnen het team
+
+Tijdens dit project was ik verantwoordelijk voor de matching- en filterfunctionaliteit. Ik zorgde ervoor dat gebruikers en vacatures goed aan elkaar gekoppeld konden worden op basis van hun voorkeuren, en dat de filters logisch en bruikbaar werkten. Daarnaast heb ik de linters in ons project opgezet en meegedacht over welke API het beste zou passen voor onze filter- en sorteerfunctie.
+
+## Mijn aanpak tijdens het project
+
+Het lastigste aan mijn component vond ik het werkend krijgen van het matchingsysteem. De logica achter de matches klopte eigenlijk wel: zowel de gebruiker als het bedrijf moesten elkaar accepteren voordat er een match zichtbaar werd, en in de database zag ik ook dat dit goed werd opgeslagen. Alleen op de pagina zelf verscheen er niks.
+
+Dat maakte het juist frustrerend, omdat de data er wel was, maar niet goed werd weergegeven voor de gebruiker. Ik heb hier best veel tijd in gestoken door routes te controleren, de EJS-templates na te lopen en te kijken welke data er precies naar de view werd gestuurd. Uiteindelijk vond ik waar het misging, maar dat kostte wel wat moeite.
+
+Wat ik hier vooral van heb geleerd, is dat dit soort problemen anders zijn dan een gewone error. Als je geen foutmelding krijgt maar de pagina blijft leeg, moet je veel systematischer zoeken waar het probleem zit.
+
+## Feedback en leerpunten 
+
+Wat ik vooral heb meegenomen uit de feedbacksessies, is dat mijn onderdeel  de filtering  nog concreter moest worden gemaakt voor de nieuwe doelgroep. We hadden de filters nog niet echt afgestemd op volwassenen die een baan zoeken, en dat werd ook terecht benoemd. Ik voelde zelf al dat de filters nog te algemeen waren, maar had daar nog niet echt iets mee gedaan. Door de feedback ben ik daar bewuster over gaan nadenken: welke filters zijn nou echt relevant voor deze doelgroep?
+
+Daarnaast vond ik het wel fijn om te horen dat de matchingflow simpeler mag. We hoeven geen interne gespreksplanning te bouwen, maar kunnen gewoon de contactgegevens van het bedrijf tonen. Dat sluit beter aan bij wat ik al aan het maken was en maakt het geheel ook realistischer.
+
+De keuze om vacatures voortaan uit de database te halen in plaats van via een API had wel meteen impact op mijn werk. Mijn matchinglogica was namelijk gebaseerd op API-data, dus dat moet ik aanpassen. De API gebruik ik nu alleen nog voor de filters, wat eigenlijk ook logischer voelt dan hoe we het eerst hadden bedacht.
+
+## Hulpvragen en ontwikkelpunten
+
+Wat ik vooral wil verbeteren, is hoe ik debug wanneer er geen foutmelding is, maar iets gewoon niet werkt. Ik merk dat ik dan soms te lang zoek zonder echt structuur. Ik wil leren hoe ik dit systematischer aanpak, zodat ik sneller kan achterhalen waar het probleem zit, of dat nou in de route, controller of view is.
+
+Daarnaast wil ik mijn matchinglogica verder uitwerken. Op dit moment worden matches wel goed opgeslagen in de database, maar ze moeten ook duidelijk zichtbaar worden voor beide partijen op de pagina. Dat is iets waar ik nog verder aan wil werken.
 
 # Mehmet
 
