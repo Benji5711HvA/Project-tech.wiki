@@ -1,6 +1,45 @@
 # Benjamin
 
+## Mijn rol binnen het team
+
+Tijdens dit project was ik verantwoordelijk voor de account- en authenticatiepagina's en het systeem waarmee bedrijven vacatures kunnen toevoegen. Binnen het team vervulde ik vaak een technische leidersrol. Als er vragen waren over de backend, routing of de koppeling met MongoDB, werd er vaak bij mij aangeklopt. Dat vond ik prettig, maar het bracht ook verantwoordelijkheid met zich mee.
+
+## Mijn aanpak tijdens het project
+
+Het lastigste aan mijn component vond ik het werken met de API in combinatie met de formulieren. Ik had vaak het idee dat alles goed stond, maar dan bleek er toch weer iets niet te kloppen. Vooral de sectoren die ik uit de API haalde, sloten niet goed aan op wat er in het formulier stond.
+
+Ook de API zelf vond ik soms lastig om te begrijpen. De documentatie was niet altijd duidelijk, waardoor ik eerst moest uitzoeken hoe de data precies in elkaar zat voordat ik het kon gebruiken. Dit kostte uiteindelijk meer tijd dan ik had verwacht. Aan de andere kant heb ik hier wel veel van geleerd, vooral over het werken met externe data en hoe belangrijk het is dat frontend en backend goed op elkaar aansluiten.
+
+Daarnaast heb ik meegedacht over de keuze voor de API. We hebben verschillende opties bekeken, zoals JSearch, de ESCO API en Adzuna. Uiteindelijk hebben we gekozen voor Adzuna, omdat die het beste aansloot op ons project, vooral door het aanbod aan parttime vacatures en de filtermogelijkheden.
+
+Inmiddels hebben we als team besloten om vacatures niet meer via een API op te halen, maar vanuit onze eigen database. De API gebruiken we nu alleen nog voor de filters, zoals skills, locatie en vakgebied. Dat past uiteindelijk beter bij wat we willen bouwen.![alt](url)
+
+## Feedback en leerpunten
+
+Uit de feedbacksessies kwamen een paar punten naar voren waar we echt iets mee konden.
+
+Zo kregen we het advies om geen interne gespreksplanning te bouwen, maar het gewoon simpel te houden door de contactgegevens van het bedrijf te tonen. Dat maakt mijn component niet alleen overzichtelijker, maar ook realistischer.
+
+Daarnaast werd gezegd dat er bij het reageren op een vacature een duidelijke bevestiging moet komen, zodat de gebruiker weet dat de sollicitatie is verstuurd. Ook kwam naar voren dat formulier gegevens nu verdwijnen als er een fout zit in het formulier. Dit ga ik aanpassen, zodat ingevulde velden gewoon blijven staan en gebruikers niet alles opnieuw hoeven in te vullen.
+
+Wat ik zelf vooral heb meegenomen, is dat ik soms te veel bezig was met mijn eigen onderdelen. Ik wilde vooral dat alles werkte, maar vergat af en toe om mijn keuzes te delen met het team. Voor de volgende keer wil ik daar bewuster mee omgaan. Als ik iets technisch aanpas, wil ik eerst even nadenken: heeft dit invloed op anderen? Zo ja, dan gewoon even kort overleggen of een berichtje sturen. Dat kost weinig tijd, maar kan wel veel gedoe achteraf voorkomen.
+
+## Samenwerking en werkwijze
+
+Omdat ik best wat technische kennis had, merkte ik dat teamgenoten vaak naar mij toe kwamen als iets niet werkte. Dat vond ik helemaal prima, maar ik merkte ook dat ik soms dingen aanpaste zonder dit eerst even te overleggen.
+
+Bijvoorbeeld in de routestructuur: daar heb ik dingen veranderd die ook invloed hadden op pagina’s van anderen, zonder dat zij dat wisten. Daardoor kwamen ze er later pas achter dat iets ineens niet meer werkte, wat natuurlijk niet ideaal is.
+
+Dit heeft mij wel laten inzien dat technische kennis ook een bepaalde verantwoordelijkheid met zich meebrengt. Juist omdat ik meer overzicht had over de backend, had ik mijn keuzes beter moeten delen met het team in plaats van stil door te werken.
+
+## Hulpvragen en ontwikkelpunten
+
+Wat ik vooral heb geleerd, is dat alleen technisch sterk zijn niet genoeg is als je een meer leidende rol hebt binnen een team. Ik wil beter worden in het delen van mijn keuzes, zodat iedereen weet wat er verandert en waarom.
+
+Daarnaast wil ik mezelf verder ontwikkelen in het werken met API’s. Vooral in hoe je sneller begrijpt hoe de data is opgebouwd en hoe je voorkomt dat je lang blijft hangen op dingen die niet goed op elkaar aansluiten, zoals verschillen tussen wat de API teruggeeft en wat je formulier verwacht.
+
 # Sanna
+
 
 # Mehmet
 
